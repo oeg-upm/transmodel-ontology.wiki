@@ -1,7 +1,7 @@
 #  Menu
 
 ## Use cases
-* [Use case 1](#)
+* [List of Use cases](https://github.com/oeg-upm/transmodel-ontology/wiki/Use-cases)
 
 ## Steps
 * [Competition questions](#)
