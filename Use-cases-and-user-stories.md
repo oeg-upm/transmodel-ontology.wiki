@@ -1,22 +1,22 @@
 
 # Table of Contents
 
-1.  [Special seats reserved for people with reduced mobility who use wheels](#orgfdf3746)
-2.  [Accessible stops](#org3ee4746)
-3.  [Reserved seats](#org6cc17d5)
-4.  [Pets and animals in PT](#org06d570e)
-5.  [Public WC/Restrooms at stops/stopStations](#org128bf87)
-6.  [Performance of the PT network in terms of users](#orga199ea9)
-7.  [Third party business/services inside the PT network](#org70f1665)
-8.  [Transportation exchange](#org5f990b0)
-9.  [Carbon print awareness](#orgc64b594)
-10. [Garbage collection system](#org2f9094c)
-11. [Fares](#org5365621)
+1.  [Special seats reserved for people with reduced mobility who use wheels](#orgd9501f0)
+2.  [Accessible stops](#org079b826)
+3.  [Reserved seats](#org4496939)
+4.  [Pets and animals in PT](#org09374db)
+5.  [Public WC/Restrooms at stops/stopStations](#org5834268)
+6.  [Performance of the PT network in terms of users](#org1b4d327)
+7.  [Third party business/services inside the PT network](#org4a953e4)
+8.  [Transportation exchange](#orgbd98347)
+9.  [Carbon print awareness](#org60a24d0)
+10. [Garbage collection system](#orgbaae215)
+11. [Fares](#org46ee477)
 
 
-<a id="orgfdf3746"></a>
+<a id="orgd9501f0"></a>
 
-# DONE Special seats reserved for people with reduced mobility who use wheels     :PROPOSAL:accessibility:P3:P6:
+# Special seats reserved for people with reduced mobility who use wheels
 
 1.  Description
 
@@ -81,9 +81,9 @@
         This NGO/CSO has tackled the accessibility commitment in the PT network throughout raw data.
 
 
-<a id="org3ee4746"></a>
+<a id="org079b826"></a>
 
-# DONE Accessible stops     :P6:accessibility:P3:
+# Accessible stops
 
 1.  Description
 
@@ -133,7 +133,7 @@
         The PT service provider has a service where you can search for the status of the accessibility infrastructures
         of every station (as [ratp](https://www.ratp.fr/services/etat-equipement) Paris does).
     
-    6.  DONE PT: Accessibility in timetables
+    6.  PT: Accessibility in timetables
     
         One of the most important things when you are traveling are the information panels, even more when there are
         last minute changes. The PT offers an accessible panel at the entry of every stop/stopStation.
@@ -145,9 +145,9 @@
         his/her journey into the office.
 
 
-<a id="org6cc17d5"></a>
+<a id="org4496939"></a>
 
-# DONE Reserved seats     :P6:accessibility:P3:
+# Reserved seats
 
 1.  Description
 
@@ -191,9 +191,9 @@
         The CSO/NGO wants to know the lines/journeys/dates with highest probability of availability of a reserved seat.
 
 
-<a id="org06d570e"></a>
+<a id="org09374db"></a>
 
-# DONE Pets and animals in PT     :P6:pets:P5:
+# Pets and animals in PT
 
 1.  Description
 
@@ -250,9 +250,9 @@
         used by pets owners in order to avoid them.
 
 
-<a id="org128bf87"></a>
+<a id="org5834268"></a>
 
-# DONE Public WC/Restrooms at stops/stopStations     :P6:
+# Public WC/Restrooms at stops/stopStations
 
 1.  Description
 
@@ -299,9 +299,9 @@
         men's ones. After that they have commited to [provide](https://news.pampers.com/press-release/products-services/pampers-announces-commitment-provide-5000-baby-changing-tables-insta) 5000 changing tables in public restrooms.
 
 
-<a id="orga199ea9"></a>
+<a id="org1b4d327"></a>
 
-# DONE Performance of the PT network in terms of users     :P3:P8:P6:
+# Performance of the PT network in terms of users
 
 1.  Description
 
@@ -402,9 +402,9 @@
         safe active travel.
 
 
-<a id="org70f1665"></a>
+<a id="org4a953e4"></a>
 
-# DONE Third party business/services inside the PT network     :PROPOSAL:
+# Third party business/services inside the PT network
 
 As people spend more time in PT networks some services need to be satisfied inside or close to the
 network. This can be the meal of the day, the shop of the week or some kind of paperwork. Someone needs to
@@ -423,7 +423,7 @@ know what sort of services and what business are available inside or near the st
 
 3.  User stories
 
-    1.  TODO Person who wants to buy basics products or a present
+    1.  Person who wants to buy basics products or a present
     
         Someone wants to know whether there is another market/shop open in your path or how much do you have to change
         it and how long it is gonna take it.
@@ -433,18 +433,18 @@ know what sort of services and what business are available inside or near the st
         There is a tourist who wants to send a postcard. He/she is almost fully occupied in tourism visits. She/he
         will look for a postbox in the PT network or at least near one stop/stopStation.
     
-    3.  TODO Business association report
+    3.  Business association report
     
         The Bussines Association wants to know how many business there are in the PT network and what is the evolution
         of this number in the last ten years (OpRA). They will cross this data with it own data to determine how
         useful is to set up business inside or near the stops/stopStations, what sort of business are set up.
     
-    4.  TODO Having lunch in the Subway
+    4.  Having lunch in the Subway
     
         A group of students wants to know if they can eat and drink on the bus in his/her way to the hotel. This
         information will be provided by the Open Data Portal. They will also look for a place near their trip.
     
-    5.  TODO Park & Ride areas     :PROPOSAL:
+    5.  Park & Ride areas
     
         It is very common in many cities the park & ride area, extremely useful for tourists who get to the city by
         car/van but they want to visit the city by PT. They will look for this information in the Open Data Portal.
@@ -462,9 +462,9 @@ know what sort of services and what business are available inside or near the st
         be in the Open Data Portal but also information about the nearest health public services available.
 
 
-<a id="org5f990b0"></a>
+<a id="orgbd98347"></a>
 
-# DONE Transportation exchange     :P3:P4:
+# Transportation exchange
 
 1.  Description
 
@@ -523,9 +523,9 @@ know what sort of services and what business are available inside or near the st
         the mean of transport but inside the PT network.
 
 
-<a id="orgc64b594"></a>
+<a id="org60a24d0"></a>
 
-# DONE Carbon print awareness     :PROPOSAL:
+# Carbon print awareness
 
 1.  Description
 
@@ -595,9 +595,9 @@ know what sort of services and what business are available inside or near the st
         community.
 
 
-<a id="org2f9094c"></a>
+<a id="orgbaae215"></a>
 
-# DONE Garbage collection system     :PROPOSAL:
+# Garbage collection system
 
 1.  Description
 
@@ -655,9 +655,9 @@ know what sort of services and what business are available inside or near the st
         consideration is the availability of recycling bins near the store if they are effectively bein used.
 
 
-<a id="org5365621"></a>
+<a id="org46ee477"></a>
 
-# DONE Fares     :P5:
+# Fares
 
 1.  Description
 
