@@ -1,8 +1,8 @@
 #  Menu
 
 ## Use cases
-* [List of Use cases](https://github.com/oeg-upm/transmodel-ontology/wiki/Use-cases)
-
+* [v1](https://github.com/oeg-upm/transmodel-ontology/wiki/Use-cases)
+* [v2](https://github.com/oeg-upm/transmodel-ontology/wiki/Use-cases-and-user-stories)
 ## Steps
 * [Competency questions](#)
 
