@@ -3,8 +3,8 @@
 ## Use cases
 * [v1](https://github.com/oeg-upm/transmodel-ontology/wiki/Use-cases)
 * [v2](https://github.com/oeg-upm/transmodel-ontology/wiki/Use-cases-and-user-stories)
-## Steps
-* [Competency questions](#)
+## Competency questions
+* [Facts and Competency questions](https://github.com/oeg-upm/transmodel-ontology/wiki/competency-questions)
 
 ***
 
